@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SST - Asesoría y Consultoría Virtual</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .modal-backdrop {
+            background-color: rgba(0, 0, 0, 0.5);
+        }
+        .modal {
+            transition: opacity 0.3s ease, transform 0.3s ease;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-blue-600">SST</a>
+            <div class="hidden md:flex space-x-6 items-center">
+                <a href="#cursos" class="text-gray-600 hover:text-blue-600">Cursos</a>
+                <a href="#planes" class="text-gray-600 hover:text-blue-600">Planes</a>
+                <a href="#gamificacion" class="text-gray-600 hover:text-blue-600">Gamificación</a>
+                <a href="#contacto" class="text-gray-600 hover:text-blue-600">Contacto</a>
+            </div>
+            <a href="#planes" class="hidden md:block bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition">Empezar ahora</a>
+            <button id="mobile-menu-button" class="md:hidden">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+            </button>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+            <a href="#cursos" class="block py-2 text-gray-600 hover:text-blue-600">Cursos</a>
+            <a href="#planes" class="block py-2 text-gray-600 hover:text-blue-600">Planes</a>
+            <a href="#gamificacion" class="block py-2 text-gray-600 hover:text-blue-600">Gamificación</a>
+            <a href="#contacto" class="block py-2 text-gray-600 hover:text-blue-600">Contacto</a>
+            <a href="#planes" class="block mt-2 bg-blue-600 text-white text-center px-4 py-2 rounded-lg hover:bg-blue-700 transition">Empezar ahora</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="bg-white">
+            <div class="container mx-auto px-6 py-20 text-center">
+                <h1 class="text-4xl md:text-6xl font-bold text-gray-900 leading-tight">Transforma la Seguridad Laboral con Aprendizaje Interactivo</h1>
+                <p class="mt-6 text-lg text-gray-600 max-w-3xl mx-auto">Potenciamos el crecimiento de tu empresa con asesoría accesible, flexible y una plataforma gamificada que convierte la capacitación en una experiencia motivadora.</p>
+                <div class="mt-8 flex justify-center space-x-4">
+                    <a href="#cursos" class="bg-blue-600 text-white px-8 py-3 rounded-lg text-lg font-semibold hover:bg-blue-700 transition">Explora los Cursos</a>
+                    <a href="#planes" class="bg-gray-200 text-gray-800 px-8 py-3 rounded-lg text-lg font-semibold hover:bg-gray-300 transition">Ver Planes</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="py-20">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                     <h2 class="text-3xl font-bold text-gray-900">¿Por qué elegir SST?</h2>
+                     <p class="text-gray-600 mt-2">Nuestra propuesta de valor para ti y tu empresa.</p>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="bg-white p-8 rounded-xl shadow-lg text-center">
+                        <div class="text-blue-600 mb-4">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 mx-auto" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Asesoría Flexible</h3>
+                        <p class="text-gray-600">Accede a cursos y consultoría sin importar tu horario. Nuestra plataforma está disponible 24/7 para adaptarse a tu ritmo.</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-xl shadow-lg text-center">
+                        <div class="text-blue-600 mb-4">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 mx-auto" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" /></svg>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Aprendizaje Gamificado</h3>
+                        <p class="text-gray-600">Aumenta la motivación y retención del conocimiento a través de retos, puntos y recompensas. ¡Aprender nunca fue tan divertido!</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-xl shadow-lg text-center">
+                        <div class="text-blue-600 mb-4">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-12 w-12 mx-auto" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" /></svg>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Certificación Oficial</h3>
+                        <p class="text-gray-600">Obtén certificados validados que impulsan tu perfil profesional y garantizan el cumplimiento normativo de tu empresa.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Courses Section -->
+        <section id="cursos" class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl font-bold text-gray-900">Nuestros Cursos</h2>
+                    <p class="text-gray-600 mt-2">Formación práctica, accesible y certificada.</p>
+                </div>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Course Card 1 -->
+                    <div class="course-card rounded-xl shadow-lg overflow-hidden cursor-pointer transform hover:-translate-y-2 transition-transform" data-course="epp">
+                        <img src="https://placehold.co/600x400/3B82F6/FFFFFF?text=EPP" alt="Uso de EPP" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold mb-2">Uso de EPP en Trabajos de Riesgo</h3>
+                            <p class="text-gray-600 mb-4">Aprende a seleccionar y utilizar correctamente el Equipo de Protección Personal para minimizar riesgos.</p>
+                            <span class="text-blue-600 font-semibold">Ver más detalles &rarr;</span>
+                        </div>
+                    </div>
+                    <!-- Course Card 2 -->
+                    <div class="course-card rounded-xl shadow-lg overflow-hidden cursor-pointer transform hover:-translate-y-2 transition-transform" data-course="ley">
+                        <img src="https://placehold.co/600x400/10B981/FFFFFF?text=Ley" alt="Ley SST" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold mb-2">Interpretación de la Ley N° 29783</h3>
+                            <p class="text-gray-600 mb-4">Domina el marco normativo de Seguridad y Salud en el Trabajo en Perú y evita sanciones.</p>
+                            <span class="text-blue-600 font-semibold">Ver más detalles &rarr;</span>
+                        </div>
+                    </div>
+                    <!-- Course Card 3 -->
+                    <div class="course-card rounded-xl shadow-lg overflow-hidden cursor-pointer transform hover:-translate-y-2 transition-transform" data-course="riesgos">
+                        <img src="https://placehold.co/600x400/F59E0B/FFFFFF?text=Riesgos" alt="Gestión de Riesgos" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-semibold mb-2">Gestión de Riesgos Laborales</h3>
+                            <p class="text-gray-600 mb-4">Identifica, evalúa y controla los riesgos en el entorno laboral para crear un ambiente más seguro.</p>
+                            <span class="text-blue-600 font-semibold">Ver más detalles &rarr;</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Plans Section -->
+        <section id="planes" class="py-20">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl font-bold text-gray-900">Planes de Suscripción Mensual</h2>
+                    <p class="text-gray-600 mt-2">Elige el plan que mejor se adapte a tus necesidades.</p>
+                </div>
+                <div class="flex flex-col md:flex-row justify-center items-center gap-8">
+                    <!-- Individual Plan -->
+                    <div class="bg-white p-8 rounded-xl shadow-lg border-2 border-transparent w-full max-w-md">
+                        <h3 class="text-2xl font-semibold text-center">Plan Individual</h3>
+                        <p class="text-center text-gray-500 mt-2">Para profesionales independientes.</p>
+                        <div class="text-center my-6">
+                            <span class="text-5xl font-bold">S/ 99</span>
+                            <span class="text-gray-500">/mes</span>
+                        </div>
+                        <ul class="space-y-4 text-gray-600">
+                            <li class="flex items-center"><svg class="w-6 h-6 text-green-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Acceso a todos los cursos</li>
+                            <li class="flex items-center"><svg class="w-6 h-6 text-green-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Certificación por curso finalizado</li>
+                            <li class="flex items-center"><svg class="w-6 h-6 text-green-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Participación en el ranking</li>
+                            <li class="flex items-center"><svg class="w-6 h-6 text-green-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Soporte por email</li>
+                        </ul>
+                        <button class="w-full mt-8 bg-gray-200 text-gray-800 py-3 rounded-lg font-semibold hover:bg-gray-300 transition">Seleccionar Plan</button>
+                    </div>
+                    <!-- Business Plan -->
+                    <div class="bg-white p-8 rounded-xl shadow-lg border-2 border-blue-600 w-full max-w-md relative">
+                        <span class="absolute top-0 -translate-y-1/2 bg-blue-600 text-white px-4 py-1 rounded-full text-sm font-semibold">Más Popular</span>
+                        <h3 class="text-2xl font-semibold text-center">Plan Empresarial</h3>
+                        <p class="text-center text-gray-500 mt-2">Para jefes y sus equipos.</p>
+                        <div class="text-center my-6">
+                            <span class="text-5xl font-bold">S/ 499</span>
+                            <span class="text-gray-500">/mes</span>
+                        </div>
+                        <ul class="space-y-4 text-gray-600">
+                           <li class="flex items-center font-bold text-blue-600"><svg class="w-6 h-6 text-green-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Todo lo del plan Individual, y:</li>
+                            <li class="flex items-center"><svg class="w-6 h-6 text-green-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Hasta 10 licencias para empleados</li>
+                            <li class="flex items-center"><svg class="w-6 h-6 text-green-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Dashboard de seguimiento de equipo</li>
+                            <li class="flex items-center"><svg class="w-6 h-6 text-green-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Cursos adaptados por sector</li>
+                            <li class="flex items-center"><svg class="w-6 h-6 text-green-500 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>Soporte prioritario 24/7</li>
+                        </ul>
+                        <button class="w-full mt-8 bg-blue-600 text-white py-3 rounded-lg font-semibold hover:bg-blue-700 transition">Seleccionar Plan</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gamification Section -->
+        <section id="gamificacion" class="py-20 bg-white">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-3xl font-bold text-gray-900">Aprende Jugando: Descubre la Gamificación</h2>
+                <p class="mt-4 text-lg text-gray-600 max-w-3xl mx-auto">Hemos integrado mecánicas de juego para hacer tu aprendizaje más efectivo y entretenido. Gana puntos, obtén insignias y compite con otros profesionales.</p>
+                <div class="mt-8">
+                    <button id="gamification-demo-button" class="bg-orange-500 text-white px-8 py-3 rounded-lg text-lg font-semibold hover:bg-orange-600 transition">Ver Demo de Gamificación</button>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Contact Section -->
+        <section id="contacto" class="py-20">
+            <div class="container mx-auto px-6 text-center">
+                 <h2 class="text-3xl font-bold text-gray-900">¿Tienes Preguntas?</h2>
+                 <p class="mt-4 text-lg text-gray-600 max-w-3xl mx-auto">Estamos aquí para ayudarte. Contáctanos para obtener más información sobre nuestros cursos y planes empresariales.</p>
+                 <a href="mailto:contacto@sstvirtual.com" class="mt-8 inline-block bg-blue-600 text-white px-8 py-3 rounded-lg text-lg font-semibold hover:bg-blue-700 transition">Contáctanos</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white">
+        <div class="container mx-auto px-6 py-8 text-center">
+            <a href="#" class="text-2xl font-bold">SST</a>
+            <p class="mt-4">&copy; 2024 SST Asesoría y Consultoría. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+    
+    <!-- Course Modal -->
+    <div id="course-modal" class="modal-backdrop fixed inset-0 flex items-center justify-center p-4 z-50 hidden opacity-0 overflow-y-auto">
+        <div id="modal-content" class="modal bg-white rounded-lg shadow-2xl w-full max-w-2xl overflow-hidden transform scale-95">
+            <!-- Content will be injected by JS -->
+        </div>
+    </div>
+    
+    <!-- Gamification Modal -->
+    <div id="gamification-modal" class="modal-backdrop fixed inset-0 flex items-center justify-center p-4 z-50 hidden opacity-0 overflow-y-auto">
+        <div class="modal bg-white rounded-lg shadow-2xl w-full max-w-4xl overflow-hidden transform scale-95">
+            <div class="p-6 relative">
+                 <button id="close-gamification-modal" class="absolute top-4 right-4 text-gray-500 hover:text-gray-800">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" /></svg>
+                </button>
+                <h2 class="text-2xl font-bold text-center mb-6">Demo del Dashboard de Gamificación</h2>
+                <div class="grid md:grid-cols-3 gap-6">
+                    <!-- Profile & Stats -->
+                    <div class="md:col-span-1 bg-gray-100 p-6 rounded-lg">
+                        <img src="https://placehold.co/100x100/E5E7EB/4B5563?text=AV" alt="User Avatar" class="rounded-full mx-auto mb-4 border-4 border-blue-500">
+                        <h3 class="text-xl font-semibold text-center">Juan Pérez</h3>
+                        <p class="text-center text-gray-500">Nivel 5: Experto en Riesgos</p>
+                        <div class="mt-6 text-center">
+                            <div class="text-4xl font-bold text-blue-600">8,750</div>
+                            <div class="text-gray-500">Puntos Totales</div>
+                        </div>
+                        <h4 class="font-semibold mt-8 mb-4">Insignias Obtenidas</h4>
+                        <div class="flex justify-center space-x-2">
+                            <span title="Curso EPP Completo" class="text-2xl">🛡️</span>
+                            <span title="Experto en Leyes" class="text-2xl">⚖️</span>
+                            <span title="Líder Seguro" class="text-2xl">🏆</span>
+                            <span title="Racha de 7 días" class="text-2xl">🔥</span>
+                        </div>
+                    </div>
+                    <!-- Leaderboard & Challenges -->
+                    <div class="md:col-span-2 p-6">
+                        <h4 class="text-xl font-semibold mb-4">Ranking Mensual</h4>
+                        <ul class="space-y-3">
+                            <li class="flex items-center bg-yellow-100 p-3 rounded-lg">
+                                <span class="font-bold text-lg mr-4">1.</span>
+                                <img src="https://placehold.co/40x40/FBBF24/FFFFFF?text=JP" class="w-10 h-10 rounded-full mr-3">
+                                <span class="flex-grow">Juan Pérez</span>
+                                <span class="font-semibold text-yellow-700">8,750 pts</span>
+                            </li>
+                            <li class="flex items-center bg-gray-200 p-3 rounded-lg">
+                                <span class="font-bold text-lg mr-4">2.</span>
+                                <img src="https://placehold.co/40x40/D1D5DB/FFFFFF?text=AR" class="w-10 h-10 rounded-full mr-3">
+                                <span class="flex-grow">Ana Robles</span>
+                                <span class="font-semibold text-gray-600">8,120 pts</span>
+                            </li>
+                             <li class="flex items-center bg-orange-200 p-3 rounded-lg">
+                                <span class="font-bold text-lg mr-4">3.</span>
+                                <img src="https://placehold.co/40x40/FDBA74/FFFFFF?text=CG" class="w-10 h-10 rounded-full mr-3">
+                                <span class="flex-grow">Carlos Gomez</span>
+                                <span class="font-semibold text-orange-700">7,950 pts</span>
+                            </li>
+                        </ul>
+                        
+                        <h4 class="text-xl font-semibold mt-8 mb-4">Desafío Semanal</h4>
+                        <div class="bg-blue-100 border-l-4 border-blue-500 text-blue-700 p-4 rounded-lg">
+                            <p class="font-bold">¡Identifica 5 riesgos!</p>
+                            <p>Completa el módulo de "Identificación de Peligros" antes del viernes y gana 500 puntos extra.</p>
+                             <div class="w-full bg-blue-200 rounded-full h-2.5 mt-3">
+                                <div class="bg-blue-600 h-2.5 rounded-full" style="width: 60%"></div>
+                            </div>
+                            <p class="text-right text-sm mt-1">3 de 5 completados</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // --- Mobile Menu ---
+            const mobileMenuButton = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenuButton.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            // --- Course Modal ---
+            const courseModal = document.getElementById('course-modal');
+            const modalContent = document.getElementById('modal-content');
+            const courseCards = document.querySelectorAll('.course-card');
+
+            const courseData = {
+                epp: {
+                    title: "Uso de EPP en Trabajos de Riesgo",
+                    img: "https://placehold.co/600x400/3B82F6/FFFFFF?text=EPP",
+                    description: "Un curso completo para aprender a seleccionar, inspeccionar y utilizar correctamente el Equipo de Protección Personal (EPP) en diversos entornos laborales de alto riesgo. Garantiza tu seguridad y la de tu equipo.",
+                    modules: ["Introducción a los EPP", "Tipos de EPP y su aplicación", "Inspección y mantenimiento", "Uso correcto en alturas", "Casos prácticos y evaluación"]
+                },
+                ley: {
+                    title: "Interpretación de la Ley N° 29783",
+                    img: "https://placehold.co/600x400/10B981/FFFFFF?text=Ley",
+                    description: "Este curso profundiza en el marco legal de la Seguridad y Salud en el Trabajo en Perú. Entenderás las obligaciones del empleador y los derechos del trabajador para asegurar el cumplimiento y evitar sanciones.",
+                    modules: ["Principios de la Ley 29783", "Sistema de Gestión de SST", "Derechos y Obligaciones", "Comité de SST", "Auditorías y Fiscalización"]
+                },
+                riesgos: {
+                    title: "Gestión de Riesgos Laborales",
+                    img: "https://placehold.co/600x400/F59E0B/FFFFFF?text=Riesgos",
+                    description: "Aprende la metodología IPERC (Identificación de Peligros, Evaluación de Riesgos y Controles). Este curso es fundamental para crear una cultura preventiva en tu organización.",
+                    modules: ["Conceptos básicos de peligros y riesgos", "Metodología IPERC", "Mapas de Riesgos", "Medidas de control y jerarquía", "Implementación y seguimiento"]
+                }
+            };
+            
+            function openCourseModal(courseId) {
+                const data = courseData[courseId];
+                if (!data) return;
+
+                modalContent.innerHTML = `
+                    <img src="${data.img}" alt="${data.title}" class="w-full h-64 object-cover">
+                    <div class="p-8">
+                        <button class="close-modal absolute top-4 right-4 text-white bg-black bg-opacity-30 rounded-full p-1 hover:bg-opacity-50">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" /></svg>
+                        </button>
+                        <h2 class="text-2xl font-bold mb-4">${data.title}</h2>
+                        <p class="text-gray-600 mb-6">${data.description}</p>
+                        <h3 class="text-lg font-semibold mb-3">Módulos del Curso:</h3>
+                        <ul class="list-disc list-inside space-y-2 text-gray-600">
+                            ${data.modules.map(module => `<li>${module}</li>`).join('')}
+                        </ul>
+                        <div class="mt-8 text-right">
+                             <a href="#planes" class="bg-blue-600 text-white px-6 py-2 rounded-lg font-semibold hover:bg-blue-700 transition">Inscribirme ahora</a>
+                        </div>
+                    </div>
+                `;
+                document.body.classList.add('overflow-hidden');
+                courseModal.classList.remove('hidden');
+                setTimeout(() => {
+                    courseModal.classList.remove('opacity-0');
+                    modalContent.classList.remove('scale-95');
+                }, 10);
+            }
+            
+            function closeCourseModal() {
+                 document.body.classList.remove('overflow-hidden');
+                 courseModal.classList.add('opacity-0');
+                 modalContent.classList.add('scale-95');
+                 setTimeout(() => courseModal.classList.add('hidden'), 300);
+            }
+
+            courseCards.forEach(card => {
+                card.addEventListener('click', () => openCourseModal(card.dataset.course));
+            });
+            
+            courseModal.addEventListener('click', (e) => {
+                if (e.target === courseModal || e.target.closest('.close-modal')) {
+                    closeCourseModal();
+                }
+            });
+
+            // --- Gamification Modal ---
+            const gamificationModal = document.getElementById('gamification-modal');
+            const gamificationDemoButton = document.getElementById('gamification-demo-button');
+            const closeGamificationModalButton = document.getElementById('close-gamification-modal');
+            const gamificationModalContent = gamificationModal.querySelector('.modal');
+            
+            function openGamificationModal() {
+                document.body.classList.add('overflow-hidden');
+                gamificationModal.classList.remove('hidden');
+                setTimeout(() => {
+                    gamificationModal.classList.remove('opacity-0');
+                    gamificationModalContent.classList.remove('scale-95');
+                }, 10);
+            }
+            
+            function closeGamificationModal() {
+                document.body.classList.remove('overflow-hidden');
+                gamificationModal.classList.add('opacity-0');
+                gamificationModalContent.classList.add('scale-95');
+                setTimeout(() => gamificationModal.classList.add('hidden'), 300);
+            }
+            
+            gamificationDemoButton.addEventListener('click', openGamificationModal);
+            closeGamificationModalButton.addEventListener('click', closeGamificationModal);
+            gamificationModal.addEventListener('click', (e) => {
+                if (e.target === gamificationModal) {
+                    closeGamificationModal();
+                }
+            });
+            
+        });
+    </script>
+
+</body>
+</html>
+
